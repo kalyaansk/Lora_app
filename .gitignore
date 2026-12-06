@@ -1,0 +1,67 @@
+# Miscellaneous & OS
+*.class
+*.log
+*.pyc
+*.swp
+*.swo
+*.bak
+*.orig
+*~
+.DS_Store
+Thumbs.db
+.atom/
+.build/
+.buildlog/
+.history
+.svn/
+.swiftpm/
+migrate_working_dir/
+
+# IDE / Editor
+*.iml
+*.ipr
+*.iws
+.idea/
+.vscode/
+
+# Flutter / Dart / Pub
+**/doc/api/
+**/ios/Flutter/.last_build_id
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.pub/
+/build/
+/coverage/
+flutter_*.log
+
+# Symbolication & Obfuscation
+app.*.symbols
+app.*.map.json
+
+# Android / Gradle / Release Artifacts
+/android/app/debug
+/android/app/profile
+/android/app/release
+android/.gradle/
+android/.kotlin/
+android/local.properties
+android/key.properties
+*.apk
+*.aab
+*.keystore
+*.jks
+
+# Firmware Local Secrets & Arduino Build Artifacts
+**/wifi_config.h
+firmware/**/build/
+*.bin
+*.elf
+
+# Internal Agent / Design Tooling & Reference Scratch
+.agents/
+.stitch/
+skills-lock.json
+LORA_FIRMWARE_REFERENCE.md
